@@ -1,0 +1,13 @@
+{
+    "dependencies": [
+      "."
+    ],
+    "graphs": {
+      "0_graph": "./modules/0_barista.py:graph",
+      "1_graph": "./modules/1_barista.py:graph",
+      "2_graph": "./modules/2_barista.py:graph",
+      "3_graph": "./modules/3_barista_agent.py:graph"
+    },
+    "env": ".env"
+  }
+  
